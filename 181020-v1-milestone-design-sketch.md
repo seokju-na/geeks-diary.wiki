@@ -11,7 +11,6 @@
   * User can create new note.
     - Should update `createdDatetime` and `updatedDatetime` when note created.
   * User can remove existing note.
-    - 
 
 - Note Snippet Editor
 
