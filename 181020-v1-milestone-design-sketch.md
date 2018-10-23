@@ -13,7 +13,10 @@
   * User can remove existing note.
 
 - Note Snippet Editor
-
+  * Inserting new snippet
+    - Should insert code snippet after current focused snippet when press <kbd>Cmd/Ctrl + Shift + C</kbd>
+    - Should insert text snippet after current focused snippet when press <kbd>Cmd/Ctrl + Shift + T</kbd>
+    - Should insert same snippet after current focused snippet when press <kbd>Shift + Return/Enter</kbd>
 
 - Version Control System
   * User can migrate their TIL project from github remote repository (private/public).
